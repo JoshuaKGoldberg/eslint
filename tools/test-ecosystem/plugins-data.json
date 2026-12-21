@@ -5,7 +5,7 @@
       "install": ["npm", "install"],
       "test": ["npm", "run", "test"]
     },
-    "commit": "5c1c6251a359d26d117171de3a1e258e2c15ded9",
+    "commit": "6e2978b7ad0490bfd41ccdaf5bc164286fe3e3a0",
     "repository": "https://github.com/eslint/css"
   },
   "@eslint/json": {
@@ -14,7 +14,7 @@
       "install": ["npm", "install"],
       "test": ["npm", "run", "test"]
     },
-    "commit": "237148ff7692e4b5fa813dd3bb3757eaebf866e9",
+    "commit": "39629a258ee252f261a632784e7a9821c0142732",
     "repository": "https://github.com/eslint/json"
   },
   "@eslint-community/eslint-plugin-eslint-comments": {
@@ -22,7 +22,7 @@
       "install": ["npm", "install"],
       "test": ["npm", "run", "test"]
     },
-    "commit": "de049807e525ac3e2d164c8873f9035b08eb23a6",
+    "commit": "de11b0e6db111ca9b605661f38521777e99d52bd",
     "repository": "https://github.com/eslint-community/eslint-plugin-eslint-comments"
   },
   "eslint-plugin-unicorn": {
@@ -30,7 +30,7 @@
       "install": ["npm", "install", "--legacy-peer-deps"],
       "test": ["npm", "run", "test"]
     },
-    "commit": "3ec8c0fd584e216f51175a0a61a39a34e3e80a3e",
+    "commit": "8feeda3adf30ff982d4ea561f3c33a116b624e3d",
     "repository": "https://github.com/sindresorhus/eslint-plugin-unicorn"
   },
   "eslint-plugin-vue": {
@@ -39,7 +39,7 @@
       "install": ["npm", "install"],
       "test": ["npm", "run", "test"]
     },
-    "commit": "303e74496186c4a8273e04c1975015f225d37377",
+    "commit": "562383325b29b9ce1bea09bc742e9ee6bd0e401e",
     "repository": "https://github.com/vuejs/eslint-plugin-vue"
   }
 }
